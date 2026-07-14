@@ -1,0 +1,38 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "pratice-making-app",
+          "appId": "1:495249513095:android:e9f320095f58b469557622",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "pratice-making-app",
+          "configurations": {
+            "android": "1:495249513095:android:e9f320095f58b469557622",
+            "ios": "1:495249513095:ios:1f813664759da832557622",
+            "web": "1:495249513095:web:5d5823dd7d1d1564557622",
+            "windows": "1:495249513095:web:4c3eb16c43f11c71557622"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
